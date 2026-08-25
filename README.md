@@ -145,3 +145,7 @@ ls ~/.zcode/v2/config.json.bak.*
 # 恢复
 cp ~/.zcode/v2/config.json.bak.<timestamp> ~/.zcode/v2/config.json
 ```
+
+## 许可证
+
+本项目基于 [GPL-3.0](LICENSE) 协议开源。
